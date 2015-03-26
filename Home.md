@@ -1,5 +1,6 @@
 ## 存储结构
 
+```
 var Item = new Schema({
   disable: {type: Boolean, default: false}
   name: String,
@@ -23,3 +24,4 @@ var Store = new Schema({
     number: Number
   ]
 })
+```
