@@ -1,6 +1,6 @@
 ## 存储结构
 
-```
+```javascript
 var Item = new Schema({
   disable: {type: Boolean, default: false}
   name: String,
